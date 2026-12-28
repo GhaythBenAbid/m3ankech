@@ -1,7 +1,7 @@
 // Keeps the game's files in the browser, so it opens fast and works offline.
 // The build fills in FILES: every file and a fingerprint of its contents. Only
 // files whose fingerprint changed are downloaded again after an update.
-const FILES = {"index.html":"fcd36a9cb0392941","art/background.webp":"1d4d312c279428a6","art/stage-main.webp":"3b6be25548038503","art/stage-soft.webp":"4a13851d7072519b","assets/index-bbJGKdJi.js":"67d406009cddcc9a","packs/black-jacket-6197042d.webp":"6197042daf87756f","packs/brown-jacket-34e17853.webp":"34e178531534c5f3","packs/coach-a2276853.webp":"a227685318e7670b","packs/hero-52ddb8f3.webp":"52ddb8f316e8284f","packs/menu-5e36b17e.webp":"5e36b17e72554fee","packs/sounds-924fceb9.json":"924fceb9e2bb76d6","packs/varsity-41ffc2ec.webp":"41ffc2ec8c2507b5","packs/zahmoula-34ae11aa.webp":"34ae11aa4bba884b"};
+const FILES = {"index.html":"b1a2689aab37f24b","art/background.webp":"1d4d312c279428a6","art/menu.webp":"8052a5ee1ba03ecc","art/stage-main.webp":"3b6be25548038503","art/stage-soft.webp":"4a13851d7072519b","assets/index-Cu47vqLR.js":"8998201d8acd43c5","packs/black-jacket-6197042d.webp":"6197042daf87756f","packs/brown-jacket-34e17853.webp":"34e178531534c5f3","packs/coach-a2276853.webp":"a227685318e7670b","packs/hero-52ddb8f3.webp":"52ddb8f316e8284f","packs/menu-5e36b17e.webp":"5e36b17e72554fee","packs/sounds-924fceb9.json":"924fceb9e2bb76d6","packs/varsity-41ffc2ec.webp":"41ffc2ec8c2507b5","packs/zahmoula-34ae11aa.webp":"34ae11aa4bba884b"};
 const CACHE = 'm3ankech';
 const SCOPE = self.registration.scope;
 const keyOf = (path) => `${SCOPE}${path}?v=${FILES[path]}`;
